@@ -1,0 +1,11 @@
+C32_PROFILE/1
+id=polnaya-huynya-ne-kachayte-e2673e
+name=Полная хуйня не качайте
+version=1
+mod=1577945842|zz1577945842.gro|4a59e996c7381a2672eaf212455f1d2efd453a50a885ec68f3aea1cf431fc2dd|A Seriously Stupid HD Remaster (Part 1/4)
+mod=1756452313|zz1756452313.gro|3572959de75b804e6473a68eff8ea2b3896022b5aad10882b5e3491ef626ebc6|A Seriously Stupid HD Remaster (Part 2/4)
+mod=2303915713|zz2303915713.gro|b1f8c7fe50bade67e3b018781c29fb798d1cd8783d8dbe3b7b4c6d0a93edc642|A Seriously Stupid HD Remaster (Part 3/4)
+mod=2303924895|zz2303924895.gro|058b9034fb2d7f6a5de1dead8e46f7cc4a66f1a284e7f48eaecd83ccfeb78ffa|A Seriously Stupid HD Remaster (Part 4/4)
+mod=1697195872|zz1697195872.gro|729b499b382eacc02043d54a85a011d2f0650cf23658583d459d121a2090f883|Alt-Fire Weapons [Resource]
+mod=2361060653|zz2361060653.gro|b3dcd4470aca1c2d51e3930d38b8b61b2ea67c6ac018171f112023f59760cafa|Serious Sam 4 Skyboxes (Resource Pack)
+allow=Content/**
