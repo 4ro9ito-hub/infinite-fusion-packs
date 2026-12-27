@@ -8,4 +8,6 @@ mod=2303915713|zz2303915713.gro|b1f8c7fe50bade67e3b018781c29fb798d1cd8783d8dbe3b
 mod=2303924895|zz2303924895.gro|058b9034fb2d7f6a5de1dead8e46f7cc4a66f1a284e7f48eaecd83ccfeb78ffa|A Seriously Stupid HD Remaster (Part 4/4)
 mod=1697195872|zz1697195872.gro|729b499b382eacc02043d54a85a011d2f0650cf23658583d459d121a2090f883|Alt-Fire Weapons [Resource]
 mod=2361060653|zz2361060653.gro|b3dcd4470aca1c2d51e3930d38b8b61b2ea67c6ac018171f112023f59760cafa|Serious Sam 4 Skyboxes (Resource Pack)
+mod=1594058389|zz1594058389.gro|55c303946afbbec7da47f5f01dcdd96035a441be78f7c9650c2d56f3ba365154|The Talos Principle - Skyboxes [Resource]
+mod=1558983638|zz1558983638.gro|b5dde524a09b282c4f70280b6684d73a678b08c23c48e0d4e6a9af1b2200f790|The Talos Principle Asset Pack [Resource]
 allow=Content/**
