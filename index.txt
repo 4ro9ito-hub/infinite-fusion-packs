@@ -1,2 +1,2 @@
 C32_COMMUNITY/1
-pack	fusion	573846dbc6ee3e02	00464d2d11fa62af40f02ed64b55c43b8d15639d5bee95aa040414d0302ac51e	packs/fusion/573846dbc6ee3e02-4ca4e46ebf88.txt	4ca4e46ebf88fd5d3002d4f4a7644afd8638bf1086d88af363f0ef249db62ae1	2026-12-27T18:05:49Z	1	Проверка	Проверка сервера		Desolate Tomb
+pack	fusion	573846dbc6ee3e02	00464d2d11fa62af40f02ed64b55c43b8d15639d5bee95aa040414d0302ac51e	packs/fusion/573846dbc6ee3e02-ec1c9df97d28.txt	ec1c9df97d2838aca163a0fea495615d8a3acc0bc6fbe06e8174486042816bfe	2026-12-27T18:05:52Z	1	Проверка	Проверка 2		Desolate Tomb
