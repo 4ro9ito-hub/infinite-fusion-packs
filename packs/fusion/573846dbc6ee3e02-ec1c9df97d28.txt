@@ -1,6 +1,0 @@
-C32_PROFILE/1
-id=server-test-573846
-name=Проверка 2
-version=1
-mod=971029616|zz971029616.gro|abababababababababababababababababababababababababababababababab|Desolate Tomb
-allow=Content/**
